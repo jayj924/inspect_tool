@@ -1,0 +1,20 @@
+servers:
+  
+  - name: harbor
+    ip: 8.145.48.163:22
+    user: root
+    passwordenv: "joey_password"
+
+  - name: jenkines
+    ip: 8.133.173.43:22
+    user: root
+    passwordenv: "joey_password"
+
+thresholds:
+  cpu: 80
+  memory: 95
+  disk: 85
+
+notification:
+  enabled: true
+  webhook_env: "joeyops_feishu_webhook"

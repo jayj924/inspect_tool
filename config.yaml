@@ -1,0 +1,20 @@
+servers:
+  
+  - name: example
+    ip: your_server_ip
+    user: your_name
+    passwordenv: "exmaple_password"
+
+  - name: example
+    ip: your_server_ip
+    user: your_name
+    passwordenv: "exmaple_password"
+
+thresholds:
+  cpu: 80
+  memory: 95
+  disk: 85
+
+notification:
+  enabled: true
+  webhook_env: "example_feishu_webhook"
